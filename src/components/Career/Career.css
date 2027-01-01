@@ -1,0 +1,47 @@
+.board {
+  margin-top: 36px;
+  background: var(--dk);
+  border-radius: var(--r);
+  padding: clamp(16px, 3vw, 30px);
+  overflow-x: auto;
+}
+.brow {
+  display: flex;
+  gap: clamp(10px, 2vw, 26px);
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--dkl);
+  min-width: 720px;
+}
+.brow:last-child { border-bottom: 0; }
+.fl { display: flex; gap: 3px; }
+.fl span {
+  position: relative;
+  width: clamp(14px, 1.45vw, 21px);
+  height: clamp(24px, 2.3vw, 32px);
+  background: var(--dks);
+  border-radius: min(4px, var(--r));
+  color: var(--dki);
+  font: 700 clamp(13px, 1.3vw, 18px)/clamp(24px, 2.3vw, 32px) var(--fm);
+  text-align: center;
+  overflow: hidden;
+  white-space: pre;
+}
+.fl span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--dk);
+}
+.fl.y span { color: var(--dacc); }
+.fl.now span { background: color-mix(in srgb, var(--dacc) 22%, var(--dks)); }
+.bnote { color: var(--mute); margin: 18px 0 0; max-width: 70ch; }
+@media (max-width: 720px) {
+  .board { overflow: visible; }
+  .brow { min-width: 0; flex-wrap: wrap; gap: 6px 8px; }
+  .fl { gap: 2px; flex-wrap: wrap; }
+  .fl span { width: 11px; height: 20px; font-size: 11px; line-height: 20px; border-radius: 3px; }
+}

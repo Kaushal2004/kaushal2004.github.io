@@ -1,0 +1,50 @@
+.ros { width: 100%; min-width: 720px; height: auto; display: block; }
+.ros .ed { fill: none; stroke: var(--dkl); stroke-width: 2; transition: stroke .25s, opacity .25s; }
+.ros .ed.on { stroke: var(--acc); }
+.ros .ed.off { opacity: .25; }
+.ros .tp { font: 12px var(--fm); fill: var(--mute); transition: opacity .25s; }
+.ros .tp.off { opacity: .2; }
+.ros .nd { cursor: pointer; transition: opacity .25s; outline: none; }
+.ros .nd rect { fill: var(--dk); stroke: var(--dkl); stroke-width: 1.5; transition: stroke .25s, fill .25s; }
+.ros .nd.sensor rect { stroke-dasharray: 5 4; }
+.ros .nd text { font: 600 15px var(--fb); fill: var(--ink); pointer-events: none; }
+.ros .nd text.s { font: 11.5px var(--fm); fill: var(--mute); font-weight: 400; }
+.ros .nd.on rect { stroke: var(--acc); fill: color-mix(in srgb, var(--acc) 14%, var(--dk)); }
+.ros .nd.off { opacity: .35; }
+.ros .nd:focus-visible rect { stroke: var(--acc); stroke-width: 3; stroke-dasharray: none; }
+.ros .dot { fill: var(--acc); pointer-events: none; }
+
+.rosBox { overflow-x: auto; scrollbar-width: thin; }
+.rpanel {
+  margin-top: 40px;
+  border-radius: var(--r);
+  background: var(--dks);
+  border: 1px solid var(--dkl);
+  padding: clamp(14px, 2.4vw, 24px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .rpanel { grid-template-columns: minmax(0, 1fr); }
+}
+.swipe { display: none; margin: 8px 0 0; font: 12.5px var(--fm); color: var(--dkm); }
+@media (max-width: 760px) {
+  .swipe { display: block; }
+}
+.side { border-left: 3px solid var(--dacc); padding-left: 18px; }
+.side .k { margin: 0 0 6px; }
+.side h3 { font-family: var(--fd); font-variation-settings: var(--hv); font-size: 28px; }
+.side p { color: var(--dkm); margin: 8px 0 0; }
+.side .rows { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font: 13px var(--fm); }
+.side .rows div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--dk);
+  border: 1px solid var(--dkl);
+}
+.side .rows span { color: var(--dkm); }

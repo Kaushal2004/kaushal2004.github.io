@@ -1,0 +1,34 @@
+/* Sky theme, dark only. Values measured from reference/index.html (see DESIGN.md). */
+:root {
+  color-scheme: dark;
+
+  --bg: #070d16;
+  --surf: #0e1825;
+  --ink: #e6f2ff;
+  --mute: #8fa4bb;
+  --line: #1c2b3d;
+  --acc: #5ec8ff;
+  --onacc: #070d16;
+  --dk: #04080e;
+  --dks: #0c1622;
+  --dkl: #1d2c3e;
+  --dki: #e6f2ff;
+  --dkm: #8fa4bb;
+  --dacc: #5ec8ff;
+  --dkon: #070d16;
+  --lit: #a8e2ff;
+
+  --r: 18px;
+
+  --fd: "Bricolage Grotesque", sans-serif;
+  --fb: "Figtree", system-ui, sans-serif;
+  --fm: "JetBrains Mono", monospace;
+  --hv: "opsz" 96, "wdth" 85, "wght" 700;
+  --nv: "opsz" 96, "wdth" 75, "wght" 800;
+  --ov: "opsz" 96, "wdth" 75, "wght" 800;
+  --tt: uppercase;
+  --ls: -0.03em;
+
+  --ease-reveal: cubic-bezier(.7, 0, .2, 1);
+  --ease-spring: cubic-bezier(.2, 1.6, .4, 1);
+}

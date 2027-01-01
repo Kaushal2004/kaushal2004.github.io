@@ -1,0 +1,19 @@
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+
+.mag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0 28px;
+  border-radius: min(999px, calc(var(--r) * 50));
+  font: 600 16px var(--fb);
+  text-decoration: none;
+  will-change: transform;
+  transition: background .2s, color .2s;
+  cursor: pointer;
+}
+.mag span { display: inline-block; pointer-events: none; }
+.mag.p { background: var(--acc); color: var(--onacc); border: 0; }
+.mag.p:hover { background: var(--ink); color: var(--bg); }
+.mag.o { border: 1.5px solid currentColor; background: transparent; color: inherit; }

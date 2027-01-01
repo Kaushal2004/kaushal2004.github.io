@@ -1,0 +1,19 @@
+.cur, .ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 100;
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  transform: translate(-999px, -999px);
+}
+.cur { width: 8px; height: 8px; background: #fff; margin: -4px 0 0 -4px; }
+.ring {
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid #fff;
+  margin: -19px 0 0 -19px;
+  transition: width .25s, height .25s, margin .25s;
+}
+.ring.big { width: 70px; height: 70px; margin: -35px 0 0 -35px; }

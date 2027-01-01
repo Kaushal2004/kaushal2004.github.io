@@ -1,0 +1,34 @@
+.hero {
+  padding-top: clamp(48px, 7vw, 110px);
+  padding-bottom: clamp(56px, 7vw, 100px);
+  position: relative;
+  text-align: center;
+  background: radial-gradient(60% 55% at 50% 38%, color-mix(in srgb, var(--acc) 17%, transparent), transparent 70%);
+}
+.hero .name {
+  font-family: var(--fd);
+  font-variation-settings: var(--nv);
+  font-size: clamp(56px, 11vw, 170px);
+  line-height: .88;
+  letter-spacing: var(--ls);
+  text-transform: var(--tt);
+  margin: 0;
+}
+.hero .name span { display: block; }
+.heroRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  text-align: center;
+  gap: clamp(24px, 4vw, 64px);
+  align-items: end;
+  margin-top: clamp(28px, 4vw, 52px);
+}
+.roleLine { font: 500 clamp(20px, 2.4vw, 28px)/1.25 var(--fm); white-space: nowrap; }
+.roleLine span { color: var(--acc); }
+.heroRow p { margin: 0 auto; font-size: 18px; max-width: 50ch; }
+.heroRow p + p { margin-top: 12px; color: var(--mute); font-size: 16px; }
+.hero .cta { justify-content: center; }
+@media (max-width: 860px) {
+  .roleLine { white-space: normal; }
+}

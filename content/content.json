@@ -1,0 +1,709 @@
+{
+  "meta": {
+    "title": "Kaushal Pacharne | AIML Developer, Software Developer, Robotics Engineer",
+    "description": "Portfolio of Kaushal Pacharne: AI/ML, software and robotics engineer building computer vision, deep learning, GenAI and ROS 2 systems from data to deployment.",
+    "logo": "Kaushal."
+  },
+  "nav": [
+    [
+      "What I do",
+      "#do"
+    ],
+    [
+      "Career",
+      "#career"
+    ],
+    [
+      "How I ship",
+      "#arch"
+    ],
+    [
+      "Projects",
+      "#work"
+    ],
+    [
+      "Robotics",
+      "#robotics"
+    ],
+    [
+      "Skills",
+      "#skills"
+    ],
+    [
+      "Contact",
+      "#contact"
+    ]
+  ],
+  "hero": {
+    "eyebrow": "hello, world",
+    "name": [
+      "Kaushal",
+      "Pacharne"
+    ],
+    "roles": [
+      "AIML Developer",
+      "Software Developer",
+      "Robotics Engineer"
+    ],
+    "intro": "I'm a software engineer with a B.E. in AI & ML. I write the code, train the models, and build the pipelines and infrastructure that keep them running in production.",
+    "stack": "Python and C++, PyTorch, FastAPI, Docker and Linux, GenAI with LangChain, and computer vision and ROS 2 robotics at Sveltoz Solutions.",
+    "buttons": [
+      {
+        "label": "See my work",
+        "href": "#work",
+        "style": "primary"
+      },
+      {
+        "label": "Get in touch",
+        "href": "#contact",
+        "style": "outline"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "n": 4,
+      "label": "professional projects shipped or built"
+    },
+    {
+      "n": 3,
+      "label": "academic projects in GenAI and NLP"
+    },
+    {
+      "n": "auto",
+      "label": "tools and frameworks in my stack",
+      "note": "count of unique items across skills groups"
+    },
+    {
+      "n": 3,
+      "label": "certifications in ML, Python and C++"
+    },
+    {
+      "n": 3,
+      "label": "languages: English, Hindi, Marathi"
+    }
+  ],
+  "disciplines": {
+    "eyebrow": "what I do",
+    "title": "Six disciplines, one engineer",
+    "items": [
+      {
+        "name": "Software",
+        "tag": "software development",
+        "text": "Python and C++ services, APIs with FastAPI and Flask, and desktop and web interfaces with PyQt and Streamlit.",
+        "visual": "code lines drawing in",
+        "dark": false
+      },
+      {
+        "name": "Machine learning",
+        "tag": "machine learning",
+        "text": "PyTorch, TensorFlow/Keras and Scikit-learn, with fine-tuning on custom data and CUDA GPU training.",
+        "visual": "animated bar chart",
+        "dark": false
+      },
+      {
+        "name": "MLOps",
+        "tag": "mlops",
+        "text": "From labeled data to a monitored model: training, export to ONNX, TensorRT optimization, serving and retraining.",
+        "visual": "dots travelling a data > train > onnx > serve pipeline",
+        "dark": true
+      },
+      {
+        "name": "DevOps",
+        "tag": "devops",
+        "text": "Docker, Linux and Git/GitHub for reproducible, containerized deployments on servers and edge devices.",
+        "visual": "containers dropping into a stack",
+        "dark": true
+      },
+      {
+        "name": "GenAI",
+        "tag": "generative ai",
+        "text": "LangChain and LLM tools, embeddings and vector similarity search, plus classic NLP like sentiment analysis.",
+        "visual": "chat bubbles appearing",
+        "dark": false
+      },
+      {
+        "name": "Vision and robotics",
+        "tag": "vision and robotics",
+        "text": "Detection, tracking, OCR and face recognition, and ROS 2 robots with SLAM and waypoint navigation.",
+        "visual": "scan line with moving detection boxes",
+        "dark": true
+      }
+    ]
+  },
+  "career": {
+    "eyebrow": "career",
+    "title": "Departures so far",
+    "board": [
+      [
+        "2026",
+        "AIML / ROBOTICS ENGINEER",
+        "SVELTOZ SOLUTIONS",
+        true
+      ],
+      [
+        "2025",
+        "B.E. AI AND ML",
+        "BMS COLLEGE OF ENGG",
+        false
+      ],
+      [
+        "2024",
+        "INTERN",
+        "SIEMENS RAIL AUTOMATION",
+        false
+      ],
+      [
+        "2021",
+        "CLASS 12",
+        "ASM JR COLLEGE PUNE",
+        false
+      ],
+      [
+        "2019",
+        "CLASS 10",
+        "KTES SCHOOL PUNE",
+        false
+      ]
+    ],
+    "note": "Since March 2026 at Sveltoz Solutions I develop computer vision, deep learning and robotics systems, from data labeling and fine-tuning to deployment, optimized with ONNX and TensorRT. B.E. from B.M.S. College of Engineering, Bangalore (VTU). Siemens Rail Automation (SRAPL) internship, Aug to Oct 2024. Class 12 at ASM's Junior College, Pimpri, and Class 10 at K.T.E.S. English Medium School, Rajgurunagar, Pune."
+  },
+  "projects": {
+    "eyebrow": "projects",
+    "title": "Things I've built",
+    "items": [
+      {
+        "org": "Sveltoz Solutions",
+        "title": "Number plate recognition for vehicle access",
+        "text": "Camera to plate detection, OCR, a database check and an automatic entry decision, with every event logged for auditing. Fine-tuned in PyTorch past the pretrained baseline, then exported to ONNX and TensorRT for real-time inference on embedded hardware.",
+        "tags": [
+          "PyTorch",
+          "Ultralytics",
+          "OCR",
+          "ONNX",
+          "TensorRT"
+        ],
+        "mark": "ANPR",
+        "style": "light"
+      },
+      {
+        "org": "Sveltoz Solutions",
+        "title": "Real-time face recognition for employee access",
+        "text": "RT-DETR person detection, RetinaFace, tracking, 106-point landmarks and ArcFace embeddings matched with vector similarity search. RT-DETR fine-tuned on in-house data.",
+        "tags": [
+          "RT-DETR",
+          "RetinaFace",
+          "ArcFace",
+          "Vector search"
+        ],
+        "mark": "FACE",
+        "style": "dark"
+      },
+      {
+        "org": "Sveltoz Solutions",
+        "title": "Autonomous navigating rover",
+        "text": "A ROS 2 rover that maps with SLAM, localizes itself and drives to user-defined waypoints, with vision feeding the navigation stack and a web dashboard to monitor and control it.",
+        "tags": [
+          "ROS 2",
+          "SLAM",
+          "Localization",
+          "Web dashboard"
+        ],
+        "mark": "ROVER",
+        "style": "light"
+      },
+      {
+        "org": "Academic, GenAI",
+        "title": "Quiz generation from YouTube videos",
+        "text": "Pulls a video's transcript and uses LangChain with a large language model to generate relevant question and answer pairs.",
+        "tags": [
+          "LangChain",
+          "LLM",
+          "NLP"
+        ],
+        "mark": "QUIZ",
+        "style": "accent"
+      },
+      {
+        "org": "Siemens Rail Automation, internship",
+        "title": "Automated PCB visual inspection",
+        "text": "A deep learning model that detects visual faults on circuit boards while they're tested and programmed on the production line.",
+        "tags": [
+          "Deep learning",
+          "Defect detection"
+        ],
+        "mark": "PCB",
+        "style": "light"
+      },
+      {
+        "org": "Academic, deep learning",
+        "title": "Stock price prediction with LSTM and GRU",
+        "text": "LSTM and GRU forecasting with sentiment from financial news and social media as an extra input.",
+        "tags": [
+          "LSTM",
+          "GRU",
+          "Sentiment analysis"
+        ],
+        "mark": "LSTM",
+        "style": "dark"
+      },
+      {
+        "org": "Academic, NLP",
+        "title": "Comparing sentiment models",
+        "text": "Logistic Regression, Naive Bayes and LSTM trained side by side, with word clouds, confusion matrices, a comparison UI and exported models for reuse.",
+        "tags": [
+          "Scikit-learn",
+          "LSTM",
+          "Model comparison"
+        ],
+        "mark": "NLP",
+        "style": "light"
+      }
+    ]
+  },
+  "architecture": {
+    "eyebrow": "how I ship",
+    "title": "From a model to a running service",
+    "sub": "The pattern behind my deployments: a containerized API in front of an optimized model, with logging that feeds the next round of training.",
+    "boxes": [
+      [
+        "Client",
+        "camera, app, user"
+      ],
+      [
+        "API service",
+        "FastAPI or Flask"
+      ],
+      [
+        "Model (inside a dashed 'docker container' box)",
+        "ONNX, TensorRT"
+      ],
+      [
+        "Database",
+        "results, decisions"
+      ],
+      [
+        "Logs and metrics",
+        "audit, monitoring"
+      ],
+      [
+        "Retrain on new data",
+        ""
+      ]
+    ],
+    "wires": [
+      "Client > API",
+      "API > Model",
+      "Model > Database",
+      "Model > Logs",
+      "Logs > Retrain",
+      "Retrain > API"
+    ]
+  },
+  "mlops": {
+    "eyebrow": "mlops",
+    "title": "A model is never done, it's a loop",
+    "stages": [
+      [
+        "Collect and label",
+        "Custom images and in-house data, labeled in Roboflow, CVAT and LabelImg.",
+        [
+          "Roboflow",
+          "CVAT",
+          "LabelImg"
+        ]
+      ],
+      [
+        "Train",
+        "Fine-tune detectors and classifiers on that data with PyTorch and CUDA GPUs.",
+        [
+          "PyTorch",
+          "Ultralytics",
+          "CUDA"
+        ]
+      ],
+      [
+        "Evaluate",
+        "Compare against the pretrained baseline on real-world samples before anything ships.",
+        [
+          "Baselines",
+          "Validation"
+        ]
+      ],
+      [
+        "Package",
+        "Export to ONNX and build TensorRT engines; wrap the service in Docker.",
+        [
+          "ONNX",
+          "TensorRT",
+          "Docker"
+        ]
+      ],
+      [
+        "Serve",
+        "Run inference behind an API on servers or edge devices in real time.",
+        [
+          "FastAPI",
+          "Flask",
+          "Edge devices"
+        ]
+      ],
+      [
+        "Monitor",
+        "Log every prediction and decision for auditing and to spot drift.",
+        [
+          "Logging",
+          "Audit trails"
+        ]
+      ],
+      [
+        "Retrain",
+        "Feed new, hard examples back into the dataset and start the loop again.",
+        [
+          "New data",
+          "Fine-tuning"
+        ]
+      ]
+    ]
+  },
+  "robotics": {
+    "eyebrow": "robotics",
+    "title": "How the rover's software talks to itself",
+    "sub": "A ROS 2 robot is a set of nodes passing messages over topics. Messages flow live along each topic; hover or tap a node to see what it publishes and subscribes to.",
+    "defaultNode": "planner",
+    "nodes": {
+      "camera": {
+        "label": "camera",
+        "sub": "driver",
+        "sensor": true,
+        "pos": [
+          90,
+          70
+        ],
+        "info": "Publishes raw frames from the front camera."
+      },
+      "lidar": {
+        "label": "lidar",
+        "sub": "driver",
+        "sensor": true,
+        "pos": [
+          90,
+          210
+        ],
+        "info": "Publishes 360° laser scans of the surroundings."
+      },
+      "odom": {
+        "label": "odometry",
+        "sub": "wheel encoders",
+        "sensor": true,
+        "pos": [
+          90,
+          350
+        ],
+        "info": "Publishes wheel odometry so the robot knows how far it moved."
+      },
+      "detector": {
+        "label": "detector",
+        "sub": "vision model",
+        "pos": [
+          360,
+          70
+        ],
+        "info": "Runs the object detection model on camera frames and publishes detections."
+      },
+      "slam": {
+        "label": "slam",
+        "sub": "mapping",
+        "pos": [
+          360,
+          210
+        ],
+        "info": "Builds the occupancy map from laser scans while the robot moves."
+      },
+      "loc": {
+        "label": "localization",
+        "sub": "pose estimate",
+        "pos": [
+          360,
+          350
+        ],
+        "info": "Fuses odometry and the map to estimate where the robot is."
+      },
+      "planner": {
+        "label": "planner",
+        "sub": "path to goal",
+        "pos": [
+          640,
+          150
+        ],
+        "info": "Plans a path from the robot's pose to the next goal on the map, avoiding detected obstacles."
+      },
+      "controller": {
+        "label": "controller",
+        "sub": "follow path",
+        "pos": [
+          640,
+          320
+        ],
+        "info": "Turns the planned path into velocity commands."
+      },
+      "dashboard": {
+        "label": "dashboard",
+        "sub": "web UI",
+        "pos": [
+          900,
+          110
+        ],
+        "info": "Web dashboard: shows pose and detections and sends new goals."
+      },
+      "motor": {
+        "label": "motor driver",
+        "sub": "wheels",
+        "sensor": true,
+        "pos": [
+          900,
+          330
+        ],
+        "info": "Drives the wheels from velocity commands."
+      }
+    },
+    "topics": [
+      [
+        "camera",
+        "detector",
+        "/image_raw",
+        30
+      ],
+      [
+        "lidar",
+        "slam",
+        "/scan",
+        10
+      ],
+      [
+        "odom",
+        "loc",
+        "/odom",
+        50
+      ],
+      [
+        "slam",
+        "loc",
+        "/map",
+        1
+      ],
+      [
+        "detector",
+        "planner",
+        "/detections",
+        15
+      ],
+      [
+        "slam",
+        "planner",
+        "/map",
+        1
+      ],
+      [
+        "loc",
+        "planner",
+        "/pose",
+        20
+      ],
+      [
+        "planner",
+        "controller",
+        "/path",
+        2
+      ],
+      [
+        "controller",
+        "motor",
+        "/cmd_vel",
+        20
+      ],
+      [
+        "loc",
+        "dashboard",
+        "/pose",
+        20
+      ],
+      [
+        "detector",
+        "dashboard",
+        "/detections",
+        15
+      ],
+      [
+        "dashboard",
+        "planner",
+        "/goal",
+        0
+      ]
+    ],
+    "topicsNote": "Hz 0 means 'on demand'. Node names and rates are a typical ROS 2 layout; replace with the real rover's graph if needed."
+  },
+  "skills": {
+    "eyebrow": "stack",
+    "title": "The toolkit",
+    "groups": [
+      [
+        "Software development",
+        [
+          "Python",
+          "C++",
+          "FastAPI",
+          "Flask",
+          "PyQt",
+          "Streamlit",
+          "Git/GitHub"
+        ],
+        false
+      ],
+      [
+        "Machine learning",
+        [
+          "PyTorch",
+          "TensorFlow/Keras",
+          "Scikit-learn",
+          "Fine-tuning",
+          "CUDA GPU training",
+          "LSTM",
+          "GRU",
+          "NumPy",
+          "Pandas"
+        ],
+        true
+      ],
+      [
+        "MLOps",
+        [
+          "Roboflow",
+          "CVAT",
+          "LabelImg",
+          "ONNX",
+          "TensorRT",
+          "Model serving",
+          "Retraining"
+        ],
+        false
+      ],
+      [
+        "DevOps",
+        [
+          "Docker",
+          "Linux (Ubuntu)",
+          "Git/GitHub",
+          "Containerized deployment",
+          "CI/CD",
+          "Raspberry Pi"
+        ],
+        false
+      ],
+      [
+        "GenAI and NLP",
+        [
+          "LangChain",
+          "LLMs",
+          "Embeddings",
+          "Vector similarity search",
+          "Sentiment analysis"
+        ],
+        true
+      ],
+      [
+        "Vision and robotics",
+        [
+          "OpenCV",
+          "Ultralytics",
+          "RT-DETR",
+          "RetinaFace",
+          "ArcFace",
+          "OCR",
+          "ROS 2",
+          "SLAM",
+          "Localization"
+        ],
+        false
+      ]
+    ],
+    "groupFormat": "[name, items, darkCard]"
+  },
+  "certifications": [
+    "Machine Learning in Python (2024)",
+    "Python Programming (2023)",
+    "C++ Programming (2023)"
+  ],
+  "languages": [
+    "English",
+    "Hindi",
+    "Marathi"
+  ],
+  "contact": {
+    "eyebrow": "contact",
+    "title": "Let's build something that ships",
+    "sub": "Open to AIML, software and robotics engineering roles.",
+    "email": "kaushalpacharne0104@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/kaushal-pacharne-8052b62b9",
+    "github": "https://github.com/Kaushal2004",
+    "spotlightCode": [
+      "$ docker build -t anpr-api:v2 .",
+      "$ docker run --gpus all -p 8000:8000 anpr-api:v2",
+      "from fastapi import FastAPI",
+      "app = FastAPI()",
+      "engine = trt.load(\"plate_detector.engine\")",
+      "@app.post(\"/predict\")",
+      "async def predict(frame: Frame):",
+      "    boxes = engine.detect(frame.image)",
+      "    return {\"plates\": ocr.read(boxes)}",
+      "model = torch.hub.load(\"ultralytics\", \"rtdetr\")",
+      "model.train(data=\"gate.yaml\", epochs=50, device=\"cuda\")",
+      "torch.onnx.export(model, x, \"detector.onnx\", opset_version=17)",
+      "$ trtexec --onnx=detector.onnx --saveEngine=detector.engine --fp16",
+      "chain = prompt | llm | parser",
+      "quiz = chain.invoke({\"transcript\": text})",
+      "$ ros2 launch rover_nav navigation.launch.py",
+      "$ git push origin main"
+    ]
+  },
+  "footer": {
+    "left": "© 2026 Kaushal Yogesh Pacharne",
+    "right": "Bangalore and Pune, India"
+  },
+  "ui": {
+    "nav": { "ariaLabel": "Sections" },
+    "stats": { "ariaLabel": "At a glance" },
+    "disciplines": {
+      "pipeline": ["data", "train", "onnx", "serve"],
+      "chat": [
+        "Make five quiz questions from this lecture",
+        "Q1. What does a convolution kernel do?",
+        "Next one, harder please"
+      ],
+      "detections": ["car 0.95", "person"]
+    },
+    "career": { "ariaLabel": "Career timeline" },
+    "architecture": {
+      "ariaLabel": "Architecture: client to FastAPI service, to an ONNX or TensorRT model inside Docker, results stored and logged, logs feed retraining",
+      "container": "docker container"
+    },
+    "mlops": { "ringTitle": "ML lifecycle", "stepFormat": "stage {i} of {n}" },
+    "robotics": {
+      "ariaLabel": "ROS 2 graph: camera, lidar and odometry feed detector, SLAM and localization, which feed the planner, controller and motor driver, with a web dashboard",
+      "kicker": "node",
+      "nodeSuffix": "node",
+      "publishes": "publishes",
+      "subscribes": "subscribes",
+      "hz": "Hz",
+      "onDemand": "on demand",
+      "swipe": "Swipe sideways to see the whole graph"
+    },
+    "contact": {
+      "copy": "Copy email",
+      "copied": "Copied",
+      "copyFailed": "Select the address above",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
+  }
+}

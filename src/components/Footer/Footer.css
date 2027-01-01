@@ -1,0 +1,11 @@
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 22px max(5vw, 16px) 28px;
+  color: var(--mute);
+  font-size: 14px;
+  max-width: 1240px;
+  margin: 0 auto;
+}

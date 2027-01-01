@@ -1,0 +1,13 @@
+.arch { background: var(--surf); border-block: 1px solid var(--line); }
+.archBox { margin-top: 36px; overflow-x: auto; scrollbar-width: thin; }
+.archSvg { width: 100%; min-width: 760px; height: auto; display: block; }
+.archSvg .bx rect { fill: var(--bg); stroke: var(--ink); stroke-width: 2; }
+.archSvg .bx text { font: 600 15px var(--fb); fill: var(--ink); }
+.archSvg .bx text.s { font: 12px var(--fm); fill: var(--mute); font-weight: 400; }
+.archSvg .bx { opacity: .12; transition: opacity .4s; }
+.archSvg .bx.on { opacity: 1; }
+.archSvg .wr { fill: none; stroke: var(--acc); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.archSvg .pk { fill: var(--acc); opacity: 0; transition: opacity .4s; animation: pkt 2.6s linear infinite; }
+.archSvg.done .pk { opacity: 1; }
+.archSvg.idle .pk, .archSvg:not(.done) .pk { animation-play-state: paused; }
+@keyframes pkt { from { offset-distance: 0%; } to { offset-distance: 100%; } }
